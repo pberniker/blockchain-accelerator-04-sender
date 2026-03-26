@@ -1,0 +1,64 @@
+{
+	"compiler": {
+		"version": "0.8.24+commit.e11b9ed9"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "ownerAddress",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Contracts/SenderContract.sol": "SenderContract"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Contracts/SenderContract.sol": {
+			"keccak256": "0xe65247db3df10d17036f99ac479c7f7821dd6594837bf7930fbe8fc81dff5792",
+			"license": "GPL-3.0-only",
+			"urls": [
+				"bzz-raw://d4f829a876d1fde26739c4cf9537f43a45363f85dba3dafe9c9e46f811501c10",
+				"dweb:/ipfs/QmcSkbvF2GdT7wSsCWPqbEp9yD9PXn9MgmH3jU7yNAycN2"
+			]
+		}
+	},
+	"version": 1
+}
